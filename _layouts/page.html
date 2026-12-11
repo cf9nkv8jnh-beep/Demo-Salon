@@ -1,6 +1,6 @@
 {%- assign r = site.data.reglages -%}
 {%- assign pal = site.data.palettes[r.palette] | default: site.data.palettes.rose -%}
-{%- assign accent = pal.accent -%}{%- if r.couleur_perso and r.couleur_perso != "" -%}{%- assign accent = r.couleur_perso -%}{%- endif -%}
+{%- assign accent = site.data.couleurs[r.couleur] | default: pal.accent -%}
 {%- assign ft = site.data.polices[r.police_titres] | default: site.data.polices.playfair-display -%}
 {%- assign fx = site.data.polices[r.police_texte] | default: site.data.polices.inter -%}
 <!DOCTYPE html>

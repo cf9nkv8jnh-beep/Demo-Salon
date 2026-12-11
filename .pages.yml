@@ -175,18 +175,40 @@ content:
       - { name: slogan, label: Slogan, type: string, description: "En pied de page et dans le titre de l'accueil sur Google." }
       - { name: logo, label: Logo, type: image, description: "En haut à gauche de chaque page. Facultatif : sans logo, le nom s'affiche en texte." }
       - name: palette
-        label: Couleurs
+        label: Ambiance (fond et texte)
+        description: "Couleur de fond des pages et des sections colorées."
+        type: select
+        options:
+          values:
+            - { value: rose, label: "🌸 Rosé" }
+            - { value: or, label: "🍦 Crème" }
+            - { value: sauge, label: "🌿 Vert très clair" }
+            - { value: nuit, label: "🩵 Bleu très clair" }
+            - { value: terracotta, label: "🍑 Pêche" }
+            - { value: noir, label: "⬜ Blanc pur" }
+      - name: couleur
+        label: Couleur principale
         description: "Boutons, liens, étoiles, prix et bandeaux colorés sur tout le site."
         type: select
         options:
           values:
-            - { value: rose, label: Rose poudré }
-            - { value: or, label: Crème et or }
-            - { value: sauge, label: Vert sauge }
-            - { value: nuit, label: Bleu nuit }
-            - { value: terracotta, label: Terracotta }
-            - { value: noir, label: Noir et blanc }
-      - { name: couleur_perso, label: Couleur principale personnalisée, type: string, description: "Facultatif, remplace la couleur de la palette. Code couleur, ex. **#7a4fa3**" }
+            - { value: rose-poudre, label: "🌸 Rose poudré" }
+            - { value: framboise, label: "💗 Framboise" }
+            - { value: rouge, label: "🔴 Rouge" }
+            - { value: corail, label: "🪸 Corail" }
+            - { value: terracotta, label: "🧱 Terracotta" }
+            - { value: orange, label: "🟠 Orange" }
+            - { value: moutarde, label: "🟡 Moutarde" }
+            - { value: or, label: "✨ Doré" }
+            - { value: vert-sauge, label: "🌿 Vert sauge" }
+            - { value: vert-foret, label: "🌲 Vert forêt" }
+            - { value: turquoise, label: "🩵 Turquoise" }
+            - { value: bleu-ciel, label: "🔵 Bleu ciel" }
+            - { value: bleu-nuit, label: "🌙 Bleu nuit" }
+            - { value: violet, label: "🟣 Violet" }
+            - { value: lavande, label: "💜 Lavande" }
+            - { value: taupe, label: "🤎 Taupe" }
+            - { value: noir, label: "⚫ Noir" }
       - name: police_titres
         label: Police des titres
         description: Tous les titres et le nom du commerce.
