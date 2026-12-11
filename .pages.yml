@@ -33,7 +33,7 @@ content:
         label: Titre de la page
         type: string
         required: true
-        description: Affiché dans l'onglet du navigateur.
+        description: "Affiché dans l'onglet du navigateur. Après **Save**, le site se met à jour en 1 à 2 minutes : [ouvrir le site](https://cf9nkv8jnh-beep.github.io/Demo-Salon/)."
       - name: permalink
         label: Adresse de la page
         type: string
@@ -43,13 +43,13 @@ content:
         label: Description pour Google
         type: text
       - name: sections
-        label: Sections de la page
-        description: Ajoutez des sections, changez leur ordre en les faisant glisser, supprimez celles dont vous ne voulez plus.
+        label: Sections de la page (de haut en bas)
+        description: "La 1re section est tout en haut de la page, la dernière juste avant le pied de page. **Faites glisser** pour changer l'ordre, **+** pour ajouter une section."
         type: block
         list: true
         blocks:
           - name: banniere
-            label: Grande bannière
+            label: Grande bannière (photo plein écran avec titre)
             fields:
               - { name: titre, label: Titre, type: string, required: true }
               - { name: sous_titre, label: Sous-titre, type: text }
@@ -57,7 +57,7 @@ content:
               - { name: bouton_texte, label: Texte du bouton, type: string }
               - { name: bouton_lien, component: lien }
           - name: texte
-            label: Texte (avec photo facultative)
+            label: Texte de présentation (avec photo à côté)
             fields:
               - { name: titre, label: Titre, type: string }
               - { name: contenu, label: Texte, type: rich-text }
@@ -65,7 +65,7 @@ content:
               - { name: image_a_gauche, label: Photo à gauche, type: boolean }
               - { name: fond_colore, component: fond }
           - name: prestations
-            label: Prestations et prix
+            label: Liste de prestations et prix
             fields:
               - { name: titre, label: Titre, type: string }
               - { name: intro, label: Introduction, type: text }
@@ -80,13 +80,13 @@ content:
                   - { name: prix, label: Prix en CHF, type: string, description: "Seulement le nombre, ex. 75 ou « dès 95 »" }
               - { name: fond_colore, component: fond }
           - name: galerie
-            label: Galerie photos
+            label: Galerie (grille de photos carrées)
             fields:
               - { name: titre, label: Titre, type: string }
               - { name: photos, label: Photos, type: image, list: true }
               - { name: fond_colore, component: fond }
           - name: avis
-            label: Avis clients
+            label: Avis clients (cartes avec étoiles)
             fields:
               - { name: titre, label: Titre, type: string }
               - name: avis
@@ -103,7 +103,7 @@ content:
                       values: ["5", "4", "3", "2", "1"]
               - { name: fond_colore, component: fond }
           - name: equipe
-            label: Équipe
+            label: Équipe (photos rondes avec prénom)
             fields:
               - { name: titre, label: Titre, type: string }
               - name: membres
@@ -116,7 +116,7 @@ content:
                   - { name: photo, label: Photo, type: image }
               - { name: fond_colore, component: fond }
           - name: horaires
-            label: Horaires
+            label: Tableau des horaires
             fields:
               - { name: titre, label: Titre, type: string }
               - name: lignes
@@ -129,7 +129,7 @@ content:
               - { name: remarque, label: Remarque, type: string }
               - { name: fond_colore, component: fond }
           - name: faq
-            label: Questions fréquentes
+            label: Questions fréquentes (cliquer pour ouvrir)
             fields:
               - { name: titre, label: Titre, type: string }
               - name: questions
@@ -141,14 +141,14 @@ content:
                   - { name: reponse, label: Réponse, type: rich-text }
               - { name: fond_colore, component: fond }
           - name: appel
-            label: Bandeau d'appel (couleur principale)
+            label: Bandeau coloré avec bouton (ex. « Prendre rendez-vous »)
             fields:
               - { name: titre, label: Titre, type: string, required: true }
               - { name: texte, label: Texte, type: text }
               - { name: bouton_texte, label: Texte du bouton, type: string }
               - { name: bouton_lien, component: lien }
           - name: contact
-            label: Contact (adresse, téléphone, e-mail des Réglages)
+            label: Contact (reprend adresse, téléphone et e-mail des Réglages)
             fields:
               - { name: titre, label: Titre, type: string }
               - { name: texte, label: Texte, type: rich-text }
@@ -163,11 +163,12 @@ content:
     type: file
     path: _data/reglages.yml
     fields:
-      - { name: nom, label: Nom du commerce, type: string, required: true }
-      - { name: slogan, label: Slogan, type: string }
-      - { name: logo, label: Logo, type: image, description: "Facultatif. Sans logo, le nom s'affiche en texte." }
+      - { name: nom, label: Nom du commerce, type: string, required: true, description: "En haut à gauche de chaque page (si pas de logo), dans l'onglet du navigateur et en pied de page." }
+      - { name: slogan, label: Slogan, type: string, description: "En pied de page et dans le titre de l'accueil sur Google." }
+      - { name: logo, label: Logo, type: image, description: "En haut à gauche de chaque page. Facultatif : sans logo, le nom s'affiche en texte." }
       - name: palette
         label: Couleurs
+        description: "Boutons, liens, étoiles, prix et bandeaux colorés sur tout le site."
         type: select
         options:
           values:
@@ -180,6 +181,7 @@ content:
       - { name: couleur_perso, label: Couleur principale personnalisée, type: string, description: "Facultatif, remplace la couleur de la palette. Code couleur, ex. **#7a4fa3**" }
       - name: police_titres
         label: Police des titres
+        description: Tous les titres et le nom du commerce.
         type: select
         options:
           values:
@@ -191,6 +193,7 @@ content:
             - { value: inter, label: Inter (sobre) }
       - name: police_texte
         label: Police du texte
+        description: Tout le reste (paragraphes, menu, boutons).
         type: select
         options:
           values:
@@ -201,22 +204,23 @@ content:
             - { value: montserrat, label: Montserrat (géométrique) }
             - { value: inter, label: Inter (sobre) }
       - name: menu
-        label: Menu
+        label: Menu (en haut de chaque page)
+        description: "Dans l'ordre de gauche à droite. Faites glisser pour changer l'ordre."
         type: object
         list: true
         fields:
           - { name: texte, label: Texte, type: string }
           - { name: lien, label: Lien, type: string, description: "Adresse d'une page, ex. **/prestations/**" }
       - name: bouton_menu
-        label: Bouton du menu
+        label: Bouton coloré à droite du menu
         type: object
         fields:
           - { name: texte, label: Texte, type: string }
           - { name: lien, component: lien }
-      - { name: adresse, label: Adresse, type: string }
+      - { name: adresse, label: Adresse, type: string, description: "En pied de page et dans les sections Contact." }
       - { name: telephone, label: Téléphone, type: string }
       - { name: email, label: E-mail, type: string }
       - { name: instagram, label: Lien Instagram, type: string }
       - { name: facebook, label: Lien Facebook, type: string }
       - { name: lien_carte, label: Lien vers la carte (itinéraire), type: string }
-      - { name: mention_demo, label: Afficher « site de démonstration », type: boolean }
+      - { name: mention_demo, label: Afficher « site de démonstration », type: boolean, description: "Bandeau tout en haut. À décocher pour un vrai client." }
