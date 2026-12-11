@@ -4,8 +4,7 @@
 media:
   input: assets/images
   output: /assets/images
-  extensions: [jpg, jpeg, png, webp, svg]
-  maxsize: 5MB
+  categories: [image]
   rename: safe
 
 components:
