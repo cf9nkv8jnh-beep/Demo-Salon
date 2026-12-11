@@ -4,7 +4,7 @@ title: Accueil
 permalink: /
 description: Salon Lumière, coiffure femmes, hommes et enfants à Sion.
 sections:
-  - titre: Bienvenu au Congo
+  - titre: Bienvenu à la plage
     sous_titre: Coupes, couleurs et soins dans un salon chaleureux, au cœur de Sion.
     image: /assets/images/vue-cote-aras-ecarlate-vue-pres-tete-ara-ecarlate-488145-3540-jpg.avif
     bouton_texte: "Salut à toi jeune entrepreneur "
