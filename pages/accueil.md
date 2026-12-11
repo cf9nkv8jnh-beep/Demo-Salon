@@ -1,4 +1,5 @@
 ---
+ordre: 1
 title: Accueil
 permalink: /
 description: Salon Lumière, coiffure femmes, hommes et enfants à Sion.

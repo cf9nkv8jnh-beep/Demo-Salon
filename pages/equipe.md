@@ -1,4 +1,5 @@
 ---
+ordre: 3
 title: L'équipe
 permalink: /equipe/
 sections:

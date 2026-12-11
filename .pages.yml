@@ -26,9 +26,17 @@ content:
       template: '{primary}.md'
       field: create
     view:
-      fields: [title, permalink]
+      fields: [ordre, title, permalink]
       primary: title
+      sort: [ordre, title]
+      default:
+        sort: ordre
+        order: asc
     fields:
+      - name: ordre
+        label: Ordre dans cette liste
+        type: number
+        description: "Sert seulement à ranger la liste de la page admin (1 = en premier). L'ordre du menu du site se règle dans **Réglages du site → Menu**."
       - name: title
         label: Titre de la page
         type: string
