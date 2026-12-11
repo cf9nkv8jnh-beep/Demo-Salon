@@ -1,0 +1,26 @@
+nom: Salon Lumière
+slogan: Coiffure femmes, hommes et enfants à Sion
+logo: ""
+palette: rose
+couleur_perso: ""
+police_titres: playfair-display
+police_texte: inter
+menu:
+  - texte: Accueil
+    lien: /
+  - texte: Prestations
+    lien: /prestations/
+  - texte: L'équipe
+    lien: /equipe/
+  - texte: Contact
+    lien: /contact/
+bouton_menu:
+  texte: Prendre rendez-vous
+  lien: tel:+41270000000
+adresse: Rue de l'Exemple 1, 1950 Sion
+telephone: 027 000 00 00
+email: bonjour@exemple.ch
+instagram: ""
+facebook: ""
+lien_carte: https://www.openstreetmap.org/search?query=Sion
+mention_demo: true

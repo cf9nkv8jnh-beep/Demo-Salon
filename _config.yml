@@ -1,0 +1,7 @@
+# Réglages techniques (le client n'y touche pas : tout se règle dans la page admin)
+lang: fr-CH
+baseurl: "/demo-salon"   # nom du dépôt ; mettre "" avec un nom de domaine
+exclude: [README.md, .pages.yml, Gemfile, Gemfile.lock, vendor]
+defaults:
+  - scope: { path: "pages" }
+    values: { layout: page }
