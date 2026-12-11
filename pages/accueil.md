@@ -6,7 +6,7 @@ sections:
   - _block: banniere
     titre: Révélez votre lumière
     sous_titre: Coupes, couleurs et soins dans un salon chaleureux, au cœur de Sion.
-    image: /assets/images/banniere.svg
+    image: /assets/images/banniere.jpg
     bouton_texte: Prendre rendez-vous
     bouton_lien: tel:+41270000000
   - _block: texte
@@ -14,7 +14,7 @@ sections:
     contenu: |
       Depuis 2012, notre équipe prend le temps de vous écouter pour créer **la coupe qui vous ressemble**.
       Nous travaillons avec des produits suisses et respectueux de vos cheveux.
-    image: /assets/images/salon.svg
+    image: /assets/images/salon.jpg
     image_a_gauche: false
     fond_colore: false
   - _block: prestations
@@ -29,12 +29,12 @@ sections:
     titre: Nos réalisations
     fond_colore: false
     photos:
-      - /assets/images/galerie-1.svg
-      - /assets/images/galerie-2.svg
-      - /assets/images/galerie-3.svg
-      - /assets/images/galerie-4.svg
-      - /assets/images/galerie-5.svg
-      - /assets/images/galerie-6.svg
+      - /assets/images/galerie-1.jpg
+      - /assets/images/galerie-2.jpg
+      - /assets/images/galerie-3.jpg
+      - /assets/images/galerie-4.jpg
+      - /assets/images/galerie-5.jpg
+      - /assets/images/galerie-6.jpg
   - _block: avis
     titre: Ils nous font confiance
     fond_colore: true

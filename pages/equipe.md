@@ -11,7 +11,7 @@ sections:
     titre: ""
     fond_colore: false
     membres:
-      - { nom: Léa, role: "Fondatrice, coloriste", photo: /assets/images/equipe-lea.svg }
-      - { nom: Marco, role: Barbier, photo: /assets/images/equipe-marco.svg }
-      - { nom: Inès, role: "Coiffeuse, spécialiste mariages", photo: /assets/images/equipe-ines.svg }
+      - { nom: Léa, role: "Fondatrice, coloriste", photo: /assets/images/equipe-lea.jpg }
+      - { nom: Marco, role: Barbier, photo: /assets/images/equipe-marco.jpg }
+      - { nom: Inès, role: "Coiffeuse, spécialiste mariages", photo: /assets/images/equipe-ines.jpg }
 ---

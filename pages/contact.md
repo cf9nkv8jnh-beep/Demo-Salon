@@ -5,7 +5,7 @@ sections:
   - _block: contact
     titre: Venez nous voir
     texte: Le salon se trouve à deux minutes de la gare, parking à proximité.
-    image: /assets/images/salon.svg
+    image: /assets/images/salon.jpg
     fond_colore: false
   - _block: horaires
     titre: Horaires
